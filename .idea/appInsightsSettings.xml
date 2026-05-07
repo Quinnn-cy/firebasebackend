@@ -6,6 +6,14 @@
         <entry key="Firebase Crashlytics">
           <value>
             <InsightsFilterSettings>
+              <option name="connection">
+                <ConnectionSetting>
+                  <option name="appId" value="com.quincy.firebasebackend" />
+                  <option name="mobileSdkAppId" value="1:416789501051:android:60607b3df620e8e1a2bede" />
+                  <option name="projectId" value="my-awesome-project-2001" />
+                  <option name="projectNumber" value="416789501051" />
+                </ConnectionSetting>
+              </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
               <option name="timeIntervalDays" value="THIRTY_DAYS" />
               <option name="visibilityType" value="ALL" />

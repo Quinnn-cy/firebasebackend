@@ -2,20 +2,20 @@ package com.quincy.firebasebackend.data
 
 import android.content.Context
 import android.widget.Toast
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.navigation.NavHostController
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.database.FirebaseDatabase
+//import com.google.firebase.firestore.auth.User
 import com.quincy.firebasebackend.models.User
 import com.quincy.firebasebackend.navigation.ROUTE_HOME
 import com.quincy.firebasebackend.navigation.ROUTE_LOGIN
 
 class AuthViewModel(var navController: NavHostController, var context: Context) {
 
-    var mAuth: FirebaseAuth
-
-    init {
-        mAuth = FirebaseAuth.getInstance()
-    }
+    val mAuth: FirebaseAuth by lazy { FirebaseAuth.getInstance() }
 
     fun signup(firstname: String, lastname: String, email: String, password: String) {
         if (firstname.isBlank() || lastname.isBlank() || email.isBlank() || password.isBlank()) {
@@ -61,4 +61,18 @@ class AuthViewModel(var navController: NavHostController, var context: Context) 
             }
         }
     }
+
+    fun isloggedIn(): Boolean {
+        return mAuth.currentUser != null
+    }
+
+    fun signout() {}
+}
+
+
+@Preview
+@Composable
+private fun Signupprev() {
+//    signup()
+    AuthViewModel(NavHostController(LocalContext.current), LocalContext.current)
 }

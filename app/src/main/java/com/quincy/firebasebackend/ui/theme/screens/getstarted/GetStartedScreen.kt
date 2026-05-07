@@ -15,7 +15,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
-import com.quincy.firebasebackend.navigation.ROUTE_ADD_PRODUCTS
+import com.quincy.firebasebackend.navigation.ROUTE_REGISTER
 
 @Composable
 fun GetStartedScreen(navController: NavController) {
@@ -45,7 +45,7 @@ fun GetStartedScreen(navController: NavController) {
         Spacer(modifier = Modifier.height(50.dp))
 
         Button(
-            onClick = { navController.navigate(ROUTE_ADD_PRODUCTS) },
+            onClick = { navController.navigate(ROUTE_REGISTER) },
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 40.dp)
